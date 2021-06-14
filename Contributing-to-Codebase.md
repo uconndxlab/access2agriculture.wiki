@@ -15,4 +15,4 @@ Then move to Github website and create a pull request for your branch.  You can 
 
 ## Local Development
 
-For information on how to run the application locally to make changes, please see the Local Development Page.
+For information on how to run the application locally to make changes, please see the [Local Development Page](https://github.com/uconndxlab/access2agriculture/wiki/Local-Development).
