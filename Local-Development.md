@@ -1,6 +1,6 @@
 ## Which Folder?
 
-This repository holds code for both the front-end application (a2a) and the admin management tool (admin).  Before developing, make sure to switch your terminal directory to one of these (`cd a2a`).
+This repository holds code for both the front-end application (a2a) and the admin management tool (admin).  Before developing, make sure to switch your terminal directory to one of these (example: `cd a2a`).
 
 ## Dependencies
 
