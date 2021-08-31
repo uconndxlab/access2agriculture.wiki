@@ -7,6 +7,7 @@ An example workflow using the Github Flow:
 ```
 git checkout -b feature/name-of-my-feature
 *** make changes ***
+git add file1 file2
 git commit -m "my feature is done"
 git push -u origin feature/name-of-my-feature
 ```
