@@ -8,6 +8,8 @@ This project requires installed [NodeJS](https://nodejs.org/en/) >= v10, as well
 
 ## Project Setup
 
+Before developing, make sure to pull any existing remote changes with `git pull`.
+
 ```
 yarn install
 ```
