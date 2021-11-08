@@ -30,6 +30,10 @@ This project uses Vuetify for UI components, layouts, etc.
 
 There is a lot to this documentation, but the Styles & Animations and UI Components sections probably have most of what you need to get started. You can mostly drop in their examples and start going from there.
 
+## Testing PWA
+
+In order to test PWA, you need to build and run the application locally, outside of the serve command.  If you install the global package `serve` with yarn (`yarn global add serve`), you can use the command `yarn testpwa` to build and serve the dist directory.  Visiting the URL should prompt you to install the application.  Based on your environment, you will need to look up how to best maintain a dev environment, clearing all app data and uninstalling when necessary.
+
 
 ## Additional Local Commands
 
